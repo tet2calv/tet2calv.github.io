@@ -14,7 +14,7 @@ As it stands now, our project is taking a specific open-source project, [Jitsi M
 I am a senior here at Calvin studying computer science, currently working in IT. Besides this project, I've gotten to represent Calvin through being on the men's swim team during my freshman and sophomore year.
 
 #### Jack Pitt
-*feel free to write whatever you'd like
+I am also a senior at Calvin studying computer science. I hope to leverage the benefits of [Free Software](https://gnu.org/philosophy/free-sw.en.html) for Calvin's technological needs.
 
 ### Code
 We do not have our code defined in any one place at the moment, but it is currently based entirely on the open-source codebase, found here: [Jitsi Downloads](https://jitsi.org/downloads/)
@@ -22,5 +22,3 @@ We do not have our code defined in any one place at the moment, but it is curren
 ### Status/Report
 - Here is our project proposal: [Proposal.pdf](https://github.com/user-attachments/files/36395634/Proposal.pdf)
 - Our most recent status report: [Community-Owned Platforms - Status Update](https://github.com/user-attachments/files/36395673/Prez.1.pdf)
-
-
